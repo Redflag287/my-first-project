@@ -1,2 +1,2 @@
-* text=auto eol=lf
-*.cmd text eol=crlf
+# 源码按原样存档，不做任何换行符/编码转换（保留 2024 年原始字节）
+* -text
